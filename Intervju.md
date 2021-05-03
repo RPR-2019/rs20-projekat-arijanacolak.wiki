@@ -8,4 +8,4 @@
 8. Ukoliko očitanje koda nije moguće da li korisnik treba imati listu svih proizvoda koje može pretražiti i naći odgovarajući artikal koji se nalazi u njegovoj korpi?
 9. Ukoliko je odgovor na prethodno pitanje potvrdan, po čemu želite da se može vršiti pretraga proizvoda (po nazivu, šifri, proizvođaču, nekoj kategoriji...)?
 10. Kada korisnik završi kupovinu da li trebamo dobiti signal da je kupovina završena kako bi očitali račun? Da li je pritisak na dugme dovoljan?
-11. Trebamo li sačekati da korisnik "uplati" iznos i da onda zaključimo kupovinu i vratimo iznos koji je viška? Da li je dovoljno da korisnik unese određeni iznos brojčano, u neko polje i protiskom na dugme označi da je završio uplatu?
+11. Trebamo li sačekati da korisnik "uplati" iznos i da onda zaključimo kupovinu i vratimo iznos koji je viška? Da li je dovoljno da korisnik unese određeni iznos brojčano, u neko polje i pritiskom na dugme označi da je završio uplatu?
